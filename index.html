@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kids Academy - Детская Академия дошкольников</title>
+    <link rel="icon" type="image/png" href="IMG_5494.PNG">
+    <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header id="main-header">
+        <div class="container header-inner">
+            <div class="logo">
+                <img src="IMG_5494.PNG" alt="Kids Academy Logo">
+            </div>
+            
+            <nav class="header-nav">
+                <a href="#program">Программа</a>
+                <a href="#media">Галерея</a>
+                <a href="#reviews">Отзывы</a>
+                <a href="#teachers">Педагоги</a>
+            </nav>
+
+            <div class="header-info">
+                <span class="work-hours">⏰ 09:00–18:00</span>
+            </div>
+        </div>
+    </header>
+
+    <section class="hero container">
+        <div class="hero-text">
+            <h1>Kids Academy <span>Детская Академия дошкольников</span></h1>
+            <p>Комплексная подготовка к школе и современный Евросад. Раскрываем таланты вашего ребенка!</p>
+            <div class="hero-tags">
+                <div class="tag orange-tag">👧 Подготовка 5+</div>
+                <div class="tag blue-tag">👦 Евросад 3+</div>
+                <div class="tag green-tag">🍎 + Питание</div>
+            </div>
+            <a href="https://wa.me/87767712002?text=Здравствуйте!%20Хочу%20записать%20ребенка" class="btn" target="_blank">Записаться на урок</a>
+        </div>
+        <div class="hero-media">
+            <img src="happy-kid.avif" alt="Счастливый ребенок">
+        </div>
+    </section>
+
+    <section class="info-section">
+        <div class="container info-grid">
+            <div class="info-card"><h3>9 лет</h3><p>Успешной работы</p></div>
+            <div class="info-card"><h3>5000+</h3><p>Выпускников 🥇</p></div>
+            <div class="info-card"><h3 class="green-text">Евросад</h3><p>Забота и уют</p></div>
+        </div>
+    </section>
+
+    <section class="subjects-section container" id="program">
+        <h2 class="section-title">Наша программа</h2>
+        <div class="subjects-grid">
+            <div class="subject-item">
+                <span>Обучение грамоте</span>
+                <img src="gramota.jpg" alt="Грамота" class="subject-icon">
+            </div>
+            <div class="subject-item">
+                <span>Каллиграфия</span>
+                <img src="https://via.placeholder.com/80x80/AB47BC/FFFFFF?text=Иконка" alt="Каллиграфия" class="subject-icon">
+            </div>
+            <div class="subject-item">
+                <span>Логика</span>
+                <img src="https://via.placeholder.com/80x80/FBC02D/FFFFFF?text=Иконка" alt="Логика" class="subject-icon">
+            </div>
+            <div class="subject-item">
+                <span>Математика</span>
+                <img src="https://via.placeholder.com/80x80/E53935/FFFFFF?text=Иконка" alt="Математика" class="subject-icon">
+            </div>
+            <div class="subject-item">
+                <span>Ментальная арифметика</span>
+                <img src="https://via.placeholder.com/80x80/F37033/FFFFFF?text=Иконка" alt="Ментальная арифметика" class="subject-icon">
+            </div>
+            <div class="subject-item">
+                <span>Творчество</span>
+                <img src="https://via.placeholder.com/80x80/8BC34A/FFFFFF?text=Иконка" alt="Творчество" class="subject-icon">
+            </div>
+            <div class="subject-item">
+                <span>Казахский язык</span>
+                <img src="https://via.placeholder.com/80x80/29B6F6/FFFFFF?text=Иконка" alt="Казахский язык" class="subject-icon">
+            </div>
+            <div class="subject-item">
+                <span>Английский язык</span>
+                <img src="https://via.placeholder.com/80x80/AB47BC/FFFFFF?text=Иконка" alt="Английский язык" class="subject-icon">
+            </div>
+        </div>
+    </section>
+
+    <section class="media-section" id="media">
+        <div class="container">
+            <h2 class="section-title">Как проходят занятия</h2>
+            <div class="carousel-wrapper">
+                <button class="carousel-btn prev-btn">❮</button>
+                
+                <div class="media-carousel" id="media-carousel">
+                    <div class="media-slide">
+                        <video controls><source src="lesson1.mp4" type="video/mp4"></video>
+                    </div>
+                    <div class="media-slide">
+                        <img src="https://via.placeholder.com/600x400/E0E0E0/999999?text=Фото+Заглушка+1" alt="Фото">
+                    </div>
+                    <div class="media-slide">
+                        <video controls><source src="lesson2.mp4" type="video/mp4"></video>
+                    </div>
+                    <div class="media-slide">
+                        <img src="https://via.placeholder.com/600x400/E0E0E0/999999?text=Фото+Заглушка+2" alt="Фото">
+                    </div>
+                    <div class="media-slide">
+                        <img src="https://via.placeholder.com/600x400/E0E0E0/999999?text=Фото+Заглушка+3" alt="Фото">
+                    </div>
+                </div>
+
+                <button class="carousel-btn next-btn">❯</button>
+            </div>
+        </div>
+    </section>
+
+    <section class="reviews-section" id="reviews">
+        <div class="container">
+            <h2 class="section-title">Отзывы родителей</h2>
+            <div class="reviews-grid" id="reviews-container"></div>
+            
+            <div class="review-form-container">
+                <h3>Оставить свой отзыв</h3>
+                <form id="review-form">
+                    <input type="text" id="reviewer-name" placeholder="Ваше имя" required>
+                    <textarea id="reviewer-text" placeholder="Ваши впечатления..." rows="4" required></textarea>
+                    
+                    <div class="rating-wrapper">
+                        <div class="star-rating-input" id="star-selector">
+                            <span data-value="1" class="active">★</span>
+                            <span data-value="2" class="active">★</span>
+                            <span data-value="3" class="active">★</span>
+                            <span data-value="4" class="active">★</span>
+                            <span data-value="5" class="active">★</span>
+                        </div>
+                    </div>
+                    <input type="hidden" id="reviewer-rating" value="5">
+                    <button type="submit" class="btn btn-full">Опубликовать отзыв</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <section class="teachers-section" id="teachers">
+        <div class="container">
+            <h2 class="section-title">Наши педагоги</h2>
+            <div class="teachers-grid">
+                <div class="teacher-card">
+                    <div class="teacher-image"><img src="https://via.placeholder.com/300x300/E0E0E0/999999?text=Фото" alt="Педагог"></div>
+                    <h3>Имя Фамилия</h3>
+                    <span class="teacher-role">Старший воспитатель</span>
+                    <p>Описание опыта педагога и его подхода.</p>
+                </div>
+                <div class="teacher-card">
+                    <div class="teacher-image"><img src="https://via.placeholder.com/300x300/E0E0E0/999999?text=Фото" alt="Педагог"></div>
+                    <h3>Имя Фамилия</h3>
+                    <span class="teacher-role">Учитель английского</span>
+                    <p>Игровая форма обучения языку.</p>
+                </div>
+                <div class="teacher-card">
+                    <div class="teacher-image"><img src="https://via.placeholder.com/300x300/E0E0E0/999999?text=Фото" alt="Педагог"></div>
+                    <h3>Имя Фамилия</h3>
+                    <span class="teacher-role">Логопед-дефектолог</span>
+                    <p>Профессиональная постановка звуков.</p>
+                </div>
+                <div class="teacher-card">
+                    <div class="teacher-image"><img src="https://via.placeholder.com/300x300/E0E0E0/999999?text=Фото" alt="Педагог"></div>
+                    <h3>Имя Фамилия</h3>
+                    <span class="teacher-role">Преподаватель ИЗО</span>
+                    <p>Раскрывает творческий потенциал детей.</p>
+                </div>
+                <div class="teacher-card">
+                    <div class="teacher-image"><img src="https://via.placeholder.com/300x300/E0E0E0/999999?text=Фото" alt="Педагог"></div>
+                    <h3>Имя Фамилия</h3>
+                    <span class="teacher-role">Хореограф</span>
+                    <p>Развитие пластики и чувства ритма.</p>
+                </div>
+                <div class="teacher-card">
+                    <div class="teacher-image"><img src="https://via.placeholder.com/300x300/E0E0E0/999999?text=Фото" alt="Педагог"></div>
+                    <h3>Имя Фамилия</h3>
+                    <span class="teacher-role">Тренер по шахматам</span>
+                    <p>Развитие логики и стратегического мышления.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <h2>Готовы начать обучение?</h2>
+            <div class="footer-contacts">
+                <a href="https://instagram.com/kids_academy_aqtobe" class="btn btn-inst" target="_blank">Instagram</a>
+                <a href="https://wa.me/87767712002" class="btn btn-green" target="_blank">Написать в WhatsApp</a>
+            </div>
+            <div class="footer-bottom">
+                <div class="footer-addresses-links">
+                    <a href="https://2gis.kz/aktobe/search/Алтын Орда 21в к2" target="_blank">📍 мкр. Алтын Орда, 21в к2</a>
+                    <a href="https://2gis.kz/aktobe/search/Алтын Орда 201в" target="_blank">📍 мкр. Алтын Орда, 201в (1 офис)</a>
+                </div>
+                <p>© 2026 Kids Academy. Все права защищены.</p>
+            </div>
+        </div>
+    </footer>
+
+    <div class="modal-overlay" id="modal-overlay">
+        <div class="modal-box" id="modal-delete">
+            <div style="font-size: 50px; margin-bottom: 15px;">🗑️</div>
+            <h3>Удалить этот отзыв?</h3>
+            <p>Это действие нельзя отменить.</p>
+            <div class="modal-actions">
+                <button class="btn-cancel" onclick="window.closeModal()">Отмена</button>
+                <button class="btn-confirm-delete" id="btn-confirm-delete">Удалить</button>
+            </div>
+        </div>
+
+        <div class="modal-box" id="modal-edit">
+            <h3>Редактировать отзыв</h3>
+            <textarea id="edit-review-text" rows="5"></textarea>
+            <div class="modal-actions">
+                <button class="btn-cancel" onclick="window.closeModal()">Отмена</button>
+                <button class="btn-confirm-edit" id="btn-confirm-edit">Сохранить</button>
+            </div>
+        </div>
+    </div>
+
+    <script type="module" src="script.js"></script>
+</body>
+</html>
